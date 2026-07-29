@@ -74,6 +74,7 @@ MOTIVOS = [
     "A forma como você cuida de mim.",
     "O seu abraço é o meu lugar favorito no mundo.",
     "Você me faz querer ser uma pessoa melhor todos os dias.",
+    "Você faz eu me sentir o cara mais sortudo do mundo.",
     "A sua risada é a minha música favorita.",
 ]
 
@@ -81,6 +82,8 @@ MEMORIAS = [
     "Lembrança: O dia em que a gente ficou conversando até de madrugada.",
     "Lembrança: Nosso primeiro encontro e o quanto eu estava nervoso!",
     "Lembrança: Cada passeio simples que vira uma memória incrível com você.",
+    "Lembrança: Duckbill e como vc tava linda!.",
+    "Lembrança: Pijama verdeKKKKKKKK.",
 ]
 
 VALES = [
